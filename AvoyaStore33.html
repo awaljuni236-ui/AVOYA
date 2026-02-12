@@ -1,0 +1,2565 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>AvoyaStore - Jual Beli Akun Game Premium Termurah & Terpercaya</title>
+    <meta name="description" content="Marketplace terpercaya untuk membeli akun Roblox, Free Fire, Mobile Legends premium dengan harga terbaik. Proses instan, aman, dan garansi 100%. Customer service 24/7.">
+    <meta name="keywords" content="jual akun roblox, beli akun roblox, akun ff murah, mobile legends premium, marketplace game">
+    <meta name="author" content="AvoyaStore">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AvoyaStore - Marketplace Akun Game Premium">
+    <meta property="og:description" content="Dapatkan akun Roblox, FF, ML premium dengan harga terbaik. Garansi 100% aman, proses instan.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1614294148960-9aa740632a87?w=1200&h=630&fit=crop">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AvoyaStore - Marketplace Akun Game Premium">
+    <meta name="twitter:description" content="Dapatkan akun game premium dengan harga terbaik. Garansi 100% aman, proses instan.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "name": "AvoyaStore",
+      "description": "Marketplace terpercaya untuk membeli akun game premium",
+      "telephone": "+62-853-4195-4812",
+      "priceRange": "Rp 50.000 - Rp 500.000"
+    }
+    </script>
+    
+    <style>
+        :root {
+            --primary: #FF3366;
+            --secondary: #6366F1;
+            --accent: #10B981;
+            --dark: #0F172A;
+            --dark-soft: #1E293B;
+            --dark-light: #334155;
+            --text: #E2E8F0;
+            --text-muted: #94A3B8;
+            --border: #334155;
+            --warning: #F59E0B;
+            --success: #10B981;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--dark);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(99, 102, 241, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 51, 102, 0.1) 0%, transparent 50%);
+            animation: rotate 30s linear infinite;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        @keyframes rotate {
+            100% { transform: rotate(360deg); }
+        }
+
+        .editable {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .editable.editing {
+            outline: 2px dashed var(--primary);
+            outline-offset: 4px;
+            cursor: text;
+        }
+
+        .edit-indicator {
+            display: none;
+            position: absolute;
+            top: -30px;
+            right: 0;
+            background: var(--primary);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 8px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            z-index: 10;
+        }
+
+        .editable:hover .edit-indicator {
+            display: block;
+        }
+
+        body.admin-mode .editable {
+            cursor: pointer;
+            border: 1px dashed transparent;
+        }
+
+        body.admin-mode .editable:hover {
+            border-color: var(--primary);
+            background: rgba(255, 51, 102, 0.05);
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+            z-index: 100;
+            animation: slideDown 0.6s ease-out;
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1.2rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .logo {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.5px;
+        }
+
+        .logo-wrap {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        #syncIndicator {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #6366F1;
+            background: rgba(99,102,241,0.1);
+            padding: 0.3rem 0.7rem;
+            border-radius: 20px;
+            border: 1px solid rgba(99,102,241,0.3);
+            white-space: nowrap;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .admin-toggle {
+            display: none;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: var(--dark-soft);
+            border-radius: 10px;
+            border: 1px solid var(--border);
+        }
+
+        .admin-toggle.show {
+            display: flex;
+        }
+
+        .toggle-switch {
+            position: relative;
+            width: 48px;
+            height: 24px;
+            background: var(--dark-light);
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .toggle-switch.active {
+            background: var(--primary);
+        }
+
+        .toggle-slider {
+            position: absolute;
+            top: 2px;
+            left: 2px;
+            width: 20px;
+            height: 20px;
+            background: white;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+
+        .toggle-switch.active .toggle-slider {
+            transform: translateX(24px);
+        }
+
+        .btn {
+            padding: 0.7rem 1.5rem;
+            border-radius: 12px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-family: 'DM Sans', sans-serif;
+            display: inline-block;
+        }
+
+        .btn-ghost {
+            background: transparent;
+            color: var(--text);
+            border: 1.5px solid var(--border);
+        }
+
+        .btn-ghost:hover {
+            background: var(--dark-soft);
+            border-color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), #FF6B9D);
+            color: white;
+            box-shadow: 0 8px 20px rgba(255, 51, 102, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px rgba(255, 51, 102, 0.4);
+        }
+
+        .hero {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 6rem 2rem;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 4rem;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, var(--text), var(--text-muted));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-highlight {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto 2.5rem;
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+        }
+
+        .search-filter-section {
+            max-width: 1400px;
+            margin: 0 auto 3rem;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .filter-container {
+            background: var(--dark-soft);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .filter-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .filter-group label {
+            font-weight: 600;
+            color: var(--text);
+            font-size: 0.9rem;
+        }
+
+        .filter-input {
+            padding: 0.8rem 1rem;
+            background: var(--dark-light);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            color: var(--text);
+            font-family: 'DM Sans', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        .filter-input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(255, 51, 102, 0.1);
+        }
+
+        .category-tabs {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .category-tab {
+            padding: 0.8rem 1.5rem;
+            background: var(--dark-light);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            color: var(--text);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .category-tab:hover {
+            background: var(--dark-soft);
+            border-color: var(--primary);
+        }
+
+        .category-tab.active {
+            background: linear-gradient(135deg, var(--primary), #FF6B9D);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .products-section {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .admin-panel {
+            display: none;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--dark-soft);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+        }
+
+        .admin-panel.show {
+            display: block;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: var(--dark-soft);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border-color: var(--primary);
+        }
+
+        .product-card.reserved {
+            opacity: 0.7;
+            border-color: var(--warning);
+        }
+
+        .product-card.sold {
+            opacity: 0.75;
+            border-color: #EF4444;
+        }
+
+        .sold-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(239, 68, 68, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 5;
+            border-radius: 20px;
+            pointer-events: none;
+        }
+
+        .sold-stamp {
+            background: #EF4444;
+            color: white;
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 900;
+            letter-spacing: 4px;
+            padding: 0.6rem 2rem;
+            border-radius: 8px;
+            border: 4px solid white;
+            transform: rotate(-10deg);
+            box-shadow: 0 4px 24px rgba(239,68,68,0.5);
+            text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            position: relative;
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: linear-gradient(135deg, var(--primary), #FF6B9D);
+            color: white;
+            padding: 0.4rem 0.9rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(255, 51, 102, 0.4);
+        }
+
+        .status-badge {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            padding: 0.4rem 0.9rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .status-badge.reserved {
+            background: var(--warning);
+            color: white;
+        }
+
+        .status-badge.sold {
+            background: var(--text-muted);
+            color: white;
+        }
+
+        .product-content {
+            padding: 1.5rem;
+        }
+
+        .product-name {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--text);
+        }
+
+        .product-category {
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            background: var(--dark-light);
+            border-radius: 8px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-bottom: 0.8rem;
+        }
+
+        .product-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .product-price {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .product-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.8rem;
+        }
+
+        .product-actions.single {
+            grid-template-columns: 1fr;
+        }
+
+        .btn-order {
+            padding: 0.8rem;
+            background: linear-gradient(135deg, var(--primary), #FF6B9D);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+        }
+
+        .btn-order:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(255, 51, 102, 0.4);
+        }
+
+        .btn-order:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .btn-admin {
+            padding: 0.8rem;
+            background: var(--secondary);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-admin:hover {
+            background: #5558E3;
+            transform: translateY(-2px);
+        }
+
+        .btn-chat {
+            padding: 0.8rem;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            text-align: center;
+            display: inline-block;
+        }
+
+        .btn-chat:hover {
+            background: #059669;
+            transform: translateY(-2px);
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(5px);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .modal.show {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--dark-soft);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 2.5rem;
+            max-width: 600px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            animation: modalSlideIn 0.3s ease-out;
+        }
+
+        @keyframes modalSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-50px) scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .modal-header {
+            margin-bottom: 2rem;
+        }
+
+        .modal-header h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .close-modal:hover {
+            color: var(--primary);
+            transform: rotate(90deg);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text);
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.9rem 1rem;
+            background: var(--dark-light);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            color: var(--text);
+            font-family: 'DM Sans', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(255, 51, 102, 0.1);
+        }
+
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .payment-info {
+            background: var(--dark-light);
+            border: 2px dashed var(--primary);
+            border-radius: 16px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            text-align: center;
+        }
+
+        .payment-timer {
+            background: var(--warning);
+            color: white;
+            padding: 1rem;
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .dana-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 1rem 0;
+            letter-spacing: 2px;
+        }
+
+        .copy-btn {
+            padding: 0.6rem 1.5rem;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .copy-btn:hover {
+            background: #FF1A4F;
+        }
+
+        .form-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .btn-cancel {
+            padding: 0.9rem;
+            background: transparent;
+            border: 1px solid var(--border);
+            color: var(--text);
+            border-radius: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-cancel:hover {
+            background: var(--dark-light);
+            border-color: var(--primary);
+        }
+
+        .btn-submit {
+            padding: 0.9rem;
+            background: linear-gradient(135deg, var(--primary), #FF6B9D);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(255, 51, 102, 0.4);
+        }
+
+        .file-upload {
+            position: relative;
+            border: 2px dashed var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .file-upload:hover {
+            border-color: var(--primary);
+            background: rgba(255, 51, 102, 0.05);
+        }
+
+        .file-upload input[type="file"] {
+            position: absolute;
+            opacity: 0;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            cursor: pointer;
+        }
+
+        .image-preview {
+            max-width: 100%;
+            max-height: 200px;
+            border-radius: 12px;
+            margin-top: 1rem;
+            display: none;
+        }
+
+        .features-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .feature-tag {
+            padding: 0.4rem 0.8rem;
+            background: var(--dark-light);
+            border-radius: 8px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        footer {
+            background: var(--dark-soft);
+            border-top: 1px solid var(--border);
+            padding: 3rem 2rem;
+            margin-top: 4rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h3 {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--text);
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: var(--text-muted);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: var(--primary);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .filter-container {
+                grid-template-columns: 1fr;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-actions {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ===== ADMIN INBOX ===== */
+        .inbox-btn {
+            position: relative;
+            padding: 0.5rem 1.2rem;
+            background: var(--dark-soft);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            color: var(--text);
+            cursor: pointer;
+            font-weight: 600;
+            font-family: 'DM Sans', sans-serif;
+            transition: all 0.3s ease;
+            display: none;
+        }
+        .inbox-btn.show { display: inline-flex; align-items: center; gap: 0.4rem; }
+        .inbox-btn:hover { border-color: var(--primary); background: rgba(255,51,102,0.08); }
+        .inbox-badge {
+            position: absolute;
+            top: -6px; right: -6px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            width: 20px; height: 20px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            display: flex; align-items: center; justify-content: center;
+            animation: pulse-badge 1.5s ease-in-out infinite;
+        }
+        @keyframes pulse-badge {
+            0%,100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        .inbox-modal .modal-content { max-width: 700px; }
+        .inbox-list { display: flex; flex-direction: column; gap: 1rem; margin-top: 1rem; }
+        .inbox-item {
+            background: var(--dark);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 1.2rem 1.5rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .inbox-item.unread { border-left: 4px solid var(--primary); }
+        .inbox-item.confirmed { border-left: 4px solid var(--success); }
+        .inbox-item.rejected { border-left: 4px solid #EF4444; opacity: 0.7; }
+        .inbox-item-header {
+            display: flex; justify-content: space-between; align-items: flex-start;
+            margin-bottom: 0.8rem; gap: 1rem;
+        }
+        .inbox-item-title { font-weight: 700; font-family: 'Outfit', sans-serif; font-size: 1rem; }
+        .inbox-item-time { font-size: 0.78rem; color: var(--text-muted); white-space: nowrap; }
+        .inbox-item-body { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem; line-height: 1.6; }
+        .inbox-screenshot {
+            width: 100%; max-height: 180px; object-fit: cover;
+            border-radius: 10px; margin-bottom: 1rem; cursor: pointer;
+            border: 1px solid var(--border);
+            transition: opacity 0.3s;
+        }
+        .inbox-screenshot:hover { opacity: 0.85; }
+        .inbox-actions { display: flex; gap: 0.7rem; flex-wrap: wrap; }
+        .btn-confirm {
+            padding: 0.55rem 1.2rem;
+            background: var(--success);
+            color: white; border: none;
+            border-radius: 10px; font-weight: 600;
+            cursor: pointer; font-family: 'DM Sans', sans-serif;
+            transition: all 0.3s ease;
+        }
+        .btn-confirm:hover { background: #059669; transform: translateY(-1px); }
+        .btn-reject {
+            padding: 0.55rem 1.2rem;
+            background: transparent;
+            color: #EF4444; border: 1px solid #EF4444;
+            border-radius: 10px; font-weight: 600;
+            cursor: pointer; font-family: 'DM Sans', sans-serif;
+            transition: all 0.3s ease;
+        }
+        .btn-reject:hover { background: rgba(239,68,68,0.1); transform: translateY(-1px); }
+        .inbox-status-label {
+            display: inline-block; padding: 0.3rem 0.8rem;
+            border-radius: 8px; font-size: 0.8rem; font-weight: 600;
+        }
+        .inbox-status-label.confirmed { background: rgba(16,185,129,0.15); color: var(--success); }
+        .inbox-status-label.rejected { background: rgba(239,68,68,0.1); color: #EF4444; }
+        .inbox-empty {
+            text-align: center; padding: 3rem; color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        /* ===== TOAST NOTIFICATIONS ===== */
+        .toast-container {
+            position: fixed; bottom: 2rem; right: 2rem;
+            z-index: 9999; display: flex; flex-direction: column; gap: 0.8rem;
+        }
+        .toast {
+            background: var(--dark-soft);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 1rem 1.5rem;
+            max-width: 360px;
+            display: flex; align-items: flex-start; gap: 0.8rem;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+            animation: toastIn 0.4s cubic-bezier(0.175,0.885,0.32,1.275);
+            position: relative; overflow: hidden;
+        }
+        .toast.success { border-left: 4px solid var(--success); }
+        .toast.warning { border-left: 4px solid var(--warning); }
+        .toast.error { border-left: 4px solid #EF4444; }
+        .toast.info { border-left: 4px solid var(--secondary); }
+        @keyframes toastIn {
+            from { opacity: 0; transform: translateX(60px) scale(0.9); }
+            to { opacity: 1; transform: translateX(0) scale(1); }
+        }
+        .toast-icon { font-size: 1.4rem; flex-shrink: 0; }
+        .toast-content { flex: 1; }
+        .toast-title { font-weight: 700; font-size: 0.9rem; margin-bottom: 0.2rem; }
+        .toast-msg { font-size: 0.83rem; color: var(--text-muted); line-height: 1.4; }
+        .toast-progress {
+            position: absolute; bottom: 0; left: 0;
+            height: 3px; background: var(--primary);
+            animation: toastProgress 4s linear forwards;
+        }
+        @keyframes toastProgress { from { width: 100%; } to { width: 0%; } }
+
+        /* ===== SCREENSHOT UPLOAD IN ORDER FORM ===== */
+        .screenshot-upload-area {
+            border: 2px dashed var(--secondary);
+            border-radius: 14px;
+            padding: 1.5rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: rgba(99,102,241,0.04);
+        }
+        .screenshot-upload-area:hover {
+            border-color: var(--primary);
+            background: rgba(255,51,102,0.05);
+        }
+        .screenshot-upload-area input[type="file"] {
+            position: absolute; opacity: 0;
+            width: 100%; height: 100%; top: 0; left: 0; cursor: pointer;
+        }
+        .screenshot-preview-order {
+            max-width: 100%; max-height: 160px;
+            object-fit: cover; border-radius: 10px;
+            margin-top: 0.8rem; display: none;
+            border: 1px solid var(--border);
+        }
+
+        /* ===== RATING SYSTEM ===== */
+        .rating-section {
+            max-width: 1400px; margin: 0 auto;
+            padding: 3rem 2rem 0;
+            position: relative; z-index: 1;
+        }
+        .rating-header { text-align: center; margin-bottom: 2.5rem; }
+        .rating-header h2 { font-family: 'Outfit', sans-serif; font-size: 2rem; font-weight: 700; }
+        .rating-stats {
+            display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;
+            margin-bottom: 2rem;
+        }
+        .rating-stat-card {
+            background: var(--dark-soft); border: 1px solid var(--border);
+            border-radius: 16px; padding: 1.2rem 2rem;
+            text-align: center; min-width: 140px;
+            transition: all 0.3s ease;
+        }
+        .rating-stat-card:hover { transform: translateY(-3px); border-color: var(--primary); }
+        .rating-stat-icon { font-size: 1.8rem; margin-bottom: 0.4rem; }
+        .rating-stat-count { font-size: 1.8rem; font-weight: 700; font-family: 'Outfit', sans-serif; }
+        .rating-stat-label { color: var(--text-muted); font-size: 0.85rem; margin-top: 0.2rem; }
+        .rating-list { display: grid; gap: 1rem; }
+        .rating-card {
+            background: var(--dark-soft); border: 1px solid var(--border);
+            border-radius: 14px; padding: 1.2rem 1.5rem;
+            display: flex; align-items: flex-start; gap: 1rem;
+            animation: fadeInUp 0.5s ease-out;
+        }
+        .rating-avatar {
+            width: 44px; height: 44px; background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            font-weight: 700; font-family: 'Outfit', sans-serif; font-size: 1.1rem; flex-shrink: 0;
+        }
+        .rating-info { flex: 1; }
+        .rating-name { font-weight: 700; font-size: 0.95rem; }
+        .rating-product { font-size: 0.82rem; color: var(--text-muted); margin-top: 0.1rem; }
+        .rating-badge {
+            display: inline-block; padding: 0.3rem 0.9rem;
+            border-radius: 20px; font-size: 0.8rem; font-weight: 700;
+            margin-top: 0.5rem;
+        }
+        .rating-badge.baik { background: rgba(16,185,129,0.15); color: var(--success); }
+        .rating-badge.terbaik { background: rgba(245,158,11,0.15); color: var(--warning); }
+        .rating-badge.terpercaya { background: rgba(99,102,241,0.15); color: var(--secondary); }
+        .rating-badge.buruk { background: rgba(239,68,68,0.1); color: #EF4444; }
+        .rating-time { font-size: 0.78rem; color: var(--text-muted); white-space: nowrap; }
+        .rating-empty { text-align: center; padding: 2rem; color: var(--text-muted); }
+
+        /* RATING MODAL (Buyer side) */
+        .rating-btn-row {
+            display: flex; gap: 0.7rem; flex-wrap: wrap; justify-content: center;
+            margin: 1rem 0;
+        }
+        .rating-choose-btn {
+            padding: 0.7rem 1.4rem;
+            border: 2px solid var(--border);
+            border-radius: 12px; background: transparent;
+            color: var(--text); font-weight: 600; cursor: pointer;
+            font-family: 'DM Sans', sans-serif; transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+        .rating-choose-btn:hover { border-color: var(--primary); background: rgba(255,51,102,0.07); }
+        .rating-choose-btn.selected {
+            background: linear-gradient(135deg, var(--primary), #FF6B9D);
+            border-color: var(--primary); color: white;
+        }
+
+        /* BUYER NOTIFICATION MODAL */
+        .buyer-notif-modal .modal-content { max-width: 480px; text-align: center; }
+        .notif-icon { font-size: 4rem; margin-bottom: 1rem; }
+        .notif-title { font-family: 'Outfit', sans-serif; font-size: 1.6rem; font-weight: 700; margin-bottom: 0.8rem; }
+        .notif-msg { color: var(--text-muted); line-height: 1.7; margin-bottom: 1.5rem; }
+        .notif-highlight {
+            background: var(--dark-light); border-radius: 12px;
+            padding: 1rem; margin-bottom: 1.5rem;
+            border-left: 4px solid var(--success);
+        }
+        .notif-highlight.error { border-left-color: #EF4444; }
+
+        /* Image fullscreen view */
+        .img-fullscreen-overlay {
+            position: fixed; inset: 0; background: rgba(0,0,0,0.92);
+            z-index: 9998; display: none; align-items: center; justify-content: center;
+            cursor: pointer;
+        }
+        .img-fullscreen-overlay.show { display: flex; }
+        .img-fullscreen-overlay img { max-width: 90vw; max-height: 90vh; border-radius: 12px; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-wrap">
+                <div class="logo editable" data-edit="storeName">AvoyaStore</div>
+                <span id="syncIndicator">🌐 Live Sync</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#products">Produk</a></li>
+                <li><a href="#ratings">Rating</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="nav-cta">
+                <div class="admin-toggle" id="adminToggle">
+                    <span style="font-size: 0.9rem; font-weight: 600;">Admin Mode</span>
+                    <div class="toggle-switch" id="toggleSwitch" onclick="toggleAdminMode()">
+                        <div class="toggle-slider"></div>
+                    </div>
+                </div>
+                <button class="inbox-btn" id="inboxBtn" onclick="openInboxModal()">
+                    📬 Kotak Pesan
+                    <span class="inbox-badge" id="inboxBadge" style="display:none">0</span>
+                </button>
+                <button class="btn btn-ghost" id="adminLoginBtn">Admin Login</button>
+                <a href="https://wa.me/6285341954812" class="btn btn-primary">
+                    💬 Chat Admin
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1 class="editable" data-edit="heroTitle">
+            Marketplace <span class="hero-highlight">Akun Game</span><br>Premium Terpercaya
+        </h1>
+        <p class="editable" data-edit="heroSubtitle">
+            Dapatkan akun Roblox, Free Fire, dan Mobile Legends premium dengan harga terbaik. 
+            Garansi 100% aman, proses instan, customer service 24/7.
+        </p>
+    </section>
+
+    <section class="search-filter-section" id="products">
+        <div class="filter-container">
+            <div class="filter-group" style="grid-column: 1 / -1;">
+                <label>📂 Kategori Game</label>
+                <div class="category-tabs">
+                    <button class="category-tab active" data-category="all">Semua</button>
+                    <button class="category-tab" data-category="roblox">🎮 Roblox</button>
+                    <button class="category-tab" data-category="freefire">🔥 Free Fire</button>
+                    <button class="category-tab" data-category="mobilelegends">⚔️ Mobile Legends</button>
+                </div>
+            </div>
+            <div class="filter-group">
+                <label>💰 Harga Minimum</label>
+                <input type="number" class="filter-input" id="minPrice" placeholder="Contoh: 50000">
+            </div>
+            <div class="filter-group">
+                <label>💰 Harga Maksimum</label>
+                <input type="number" class="filter-input" id="maxPrice" placeholder="Contoh: 500000">
+            </div>
+            <div class="filter-group">
+                <label>🔍 Cari Produk</label>
+                <input type="text" class="filter-input" id="searchProduct" placeholder="Ketik nama akun...">
+            </div>
+        </div>
+    </section>
+
+    <section class="products-section">
+        <div class="admin-panel" id="adminPanel">
+            <button class="btn btn-primary" id="addProductBtn">➕ Tambah Produk</button>
+            <button class="btn btn-ghost" id="logoutBtn" style="margin-left: 1rem;">🚪 Logout</button>
+        </div>
+
+        <div class="section-header">
+            <h2>✨ Produk Terbaik Kami</h2>
+            <p class="editable" data-edit="productsDesc">Pilih akun game favorit Anda dengan harga spesial</p>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Products will be dynamically inserted here -->
+        </div>
+    </section>
+
+    <!-- Rating Section -->
+    <section class="rating-section" id="ratings">
+        <div class="rating-header">
+            <h2>⭐ Rating & Ulasan Pembeli</h2>
+            <p style="color:var(--text-muted)">Transparansi penuh dari pembeli kami</p>
+            <button onclick="openRatingModal()" class="btn btn-primary" style="margin-top:1rem;">⭐ Beri Rating</button>
+        </div>
+        <div class="rating-stats" id="ratingStats"></div>
+        <div class="rating-list" id="ratingList">
+            <div class="rating-empty">Belum ada ulasan. Jadilah yang pertama! 🎉</div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>AvoyaStore</h3>
+                <p class="editable" data-edit="footerDesc">Marketplace terpercaya untuk akun game premium. Garansi 100% aman dan terpercaya.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Kontak</h3>
+                <a href="https://wa.me/6285341954812" class="editable" data-edit="whatsapp">📱 +62 853-4195-4812</a>
+                <a href="/cdn-cgi/l/email-protection#4524332a3c2436312a3720052228242c296b262a28" class="editable" data-edit="email">📧 <span class="__cf_email__" data-cfemail="18796e7761796b6c776a7d587f75797174367b7775">[email&#160;protected]</span></a>
+            </div>
+            <div class="footer-section">
+                <h3>Layanan</h3>
+                <p>✅ Garansi 100%</p>
+                <p>⚡ Proses Instan</p>
+                <p>🔒 Aman & Terpercaya</p>
+                <p>💬 CS 24/7</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AvoyaStore. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeLoginModal()">×</button>
+            <div class="modal-header">
+                <h2>🔐 Admin Login</h2>
+                <p style="color: var(--text-muted);">Masukkan kredensial admin</p>
+            </div>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label>📱 Nomor WhatsApp</label>
+                    <input type="tel" id="adminPhone" placeholder="08xxxxxxxxxx" required>
+                </div>
+                <div class="form-group">
+                    <label>🔒 Password</label>
+                    <input type="password" id="adminPassword" placeholder="Masukkan password" required>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn-cancel" onclick="closeLoginModal()">Batal</button>
+                    <button type="submit" class="btn-submit">Login</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Product Form Modal -->
+    <div class="modal" id="productFormModal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeProductFormModal()">×</button>
+            <div class="modal-header">
+                <h2 id="formTitle">Tambah Produk</h2>
+            </div>
+            <form id="productForm">
+                <input type="hidden" id="editProductId">
+                
+                <div class="form-group">
+                    <label>📂 Kategori Game *</label>
+                    <select id="productCategory" required>
+                        <option value="">Pilih Kategori</option>
+                        <option value="roblox">🎮 Roblox</option>
+                        <option value="freefire">🔥 Free Fire</option>
+                        <option value="mobilelegends">⚔️ Mobile Legends</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>📝 Nama Produk *</label>
+                    <input type="text" id="productName" placeholder="Contoh: Akun Roblox Premium 1000 Robux" required>
+                </div>
+
+                <div class="form-group">
+                    <label>💰 Harga (Rp) *</label>
+                    <input type="number" id="productPrice" placeholder="Contoh: 150000" required>
+                </div>
+
+                <div class="form-group">
+                    <label>🏷️ Badge (Opsional)</label>
+                    <input type="text" id="productBadge" placeholder="Contoh: TERLARIS, DISKON 50%">
+                </div>
+
+                <div class="form-group">
+                    <label>📄 Deskripsi Singkat *</label>
+                    <textarea id="productShortDesc" placeholder="Deskripsi singkat produk..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>📋 Deskripsi Lengkap *</label>
+                    <textarea id="productFullDesc" placeholder="Deskripsi lengkap produk..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>⭐ Fitur-Fitur (pisahkan dengan koma) *</label>
+                    <input type="text" id="productFeatures" placeholder="Contoh: 1000 Robux, Premium 1 Bulan, Garansi" required>
+                </div>
+
+                <div class="form-group">
+                    <label>🖼️ Gambar Produk</label>
+                    <div class="file-upload" onclick="document.getElementById('productImage').click()">
+                        <input type="file" id="productImage" accept="image/*" onchange="previewImage(this)">
+                        <div id="uploadText">📷 Klik untuk upload gambar</div>
+                        <img id="imagePreview" class="image-preview">
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn-cancel" onclick="closeProductFormModal()">Batal</button>
+                    <button type="button" class="btn btn-ghost" id="deleteBtn" onclick="deleteProduct()" style="display: none;">🗑️ Hapus</button>
+                    <button type="submit" class="btn-submit">Simpan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Order Modal (Web Payment) -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeOrderModal()">×</button>
+            <div class="modal-header">
+                <h2>🛒 Form Pemesanan</h2>
+                <p style="color: var(--text-muted);">Isi data dengan benar untuk proses pemesanan</p>
+            </div>
+
+            <div class="payment-timer" id="paymentTimer">
+                ⏰ Selesaikan pembayaran dalam: <span id="timerDisplay">60:00</span>
+            </div>
+
+            <form id="orderForm">
+                <input type="hidden" id="orderProductId">
+                
+                <div class="form-group">
+                    <label>📧 Email / Gmail *</label>
+                    <input type="email" id="buyerEmail" placeholder="contoh@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label>📱 Nomor WhatsApp *</label>
+                    <input type="tel" id="buyerPhone" placeholder="08xxxxxxxxxx" required>
+                </div>
+
+                <div class="form-group">
+                    <label>👤 Nama Lengkap *</label>
+                    <input type="text" id="buyerName" placeholder="Nama lengkap Anda" required>
+                </div>
+
+                <div class="payment-info">
+                    <h3 style="margin-bottom: 1rem; color: var(--text);">💳 Informasi Pembayaran</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 1rem;">Transfer ke nomor DANA berikut:</p>
+                    <div class="dana-number" id="danaNumber">0853-4195-4812</div>
+                    <button type="button" class="copy-btn" onclick="copyDanaNumber()">📋 Salin Nomor</button>
+                    <p style="color: var(--text-muted); margin-top: 1rem; font-size: 0.9rem;">
+                        ⚠️ Setelah transfer, masukkan nomor pengirim di bawah
+                    </p>
+                </div>
+
+                <div class="form-group">
+                    <label>📲 Nomor Pengirim DANA *</label>
+                    <input type="tel" id="senderNumber" placeholder="08xxxxxxxxxx" required>
+                </div>
+
+                <div class="form-group">
+                    <label>📸 Bukti Transfer / Screenshot *</label>
+                    <div class="screenshot-upload-area" style="position:relative;" onclick="document.getElementById('screenshotInput').click()">
+                        <input type="file" id="screenshotInput" accept="image/*" onchange="previewScreenshot(this)" style="position:absolute;opacity:0;width:100%;height:100%;top:0;left:0;cursor:pointer;">
+                        <div id="screenshotUploadText">📷 Klik untuk upload screenshot bukti transfer</div>
+                        <img id="screenshotPreview" class="screenshot-preview-order" alt="Preview bukti transfer">
+                    </div>
+                    <p style="color:var(--text-muted);font-size:0.82rem;margin-top:0.4rem;">⚠️ Screenshot akan dikirim otomatis ke admin untuk verifikasi</p>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn-cancel" onclick="closeOrderModal()">Batal</button>
+                    <button type="submit" class="btn-submit">✅ Konfirmasi Pesanan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Inbox Modal -->
+    <div class="modal inbox-modal" id="inboxModal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeInboxModal()">×</button>
+            <div class="modal-header">
+                <h2>📬 Kotak Pesan Admin</h2>
+                <p style="color:var(--text-muted)">Semua aktivitas pembelian masuk di sini</p>
+            </div>
+            <div class="inbox-list" id="inboxList">
+                <div class="inbox-empty">📭 Belum ada pesan masuk</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Buyer Notification Modal (after confirm/reject) -->
+    <div class="modal buyer-notif-modal" id="buyerNotifModal">
+        <div class="modal-content">
+            <div class="notif-icon" id="buyerNotifIcon">✅</div>
+            <div class="notif-title" id="buyerNotifTitle">Pembayaran Dikonfirmasi!</div>
+            <div class="notif-msg" id="buyerNotifMsg"></div>
+            <div class="notif-highlight" id="buyerNotifHighlight"></div>
+            <button class="btn-submit" onclick="closeBuyerNotif()" style="width:100%;padding:1rem;">Oke, Mengerti!</button>
+        </div>
+    </div>
+
+    <!-- Rating Modal (for buyers) -->
+    <div class="modal" id="ratingModal">
+        <div class="modal-content" style="max-width:480px;text-align:center;">
+            <button class="close-modal" onclick="closeRatingModal()">×</button>
+            <div class="modal-header">
+                <h2>⭐ Berikan Rating</h2>
+                <p style="color:var(--text-muted)">Bagaimana pengalaman belanja kamu?</p>
+            </div>
+            <div class="form-group" style="text-align:left;">
+                <label>👤 Nama Kamu</label>
+                <input type="text" id="ratingName" placeholder="Masukkan nama kamu...">
+            </div>
+            <div class="form-group" style="text-align:left;">
+                <label>🎮 Produk yang Dibeli</label>
+                <input type="text" id="ratingProduct" placeholder="Nama produk...">
+            </div>
+            <p style="font-weight:600;margin-bottom:0.8rem;">Pilih Rating:</p>
+            <div class="rating-btn-row">
+                <button class="rating-choose-btn" data-rating="baik" onclick="selectRating(this)">👍 Baik</button>
+                <button class="rating-choose-btn" data-rating="terbaik" onclick="selectRating(this)">🏆 Terbaik</button>
+                <button class="rating-choose-btn" data-rating="terpercaya" onclick="selectRating(this)">🔒 Terpercaya</button>
+                <button class="rating-choose-btn" data-rating="buruk" onclick="selectRating(this)">👎 Buruk</button>
+            </div>
+            <input type="hidden" id="selectedRating" value="">
+            <button class="btn-submit" onclick="submitRating()" style="width:100%;margin-top:1.5rem;padding:1rem;">
+                ✅ Kirim Rating
+            </button>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Fullscreen Image Viewer -->
+    <div class="img-fullscreen-overlay" id="imgFullscreen" onclick="closeFullscreen()">
+        <img id="imgFullscreenSrc" src="" alt="Screenshot">
+    </div>
+
+    <script>
+        // Configuration
+        const ADMIN_PHONE = '085341954812';
+        const ADMIN_PASSWORD = 'Avoya123';
+        const AUTH_KEY = 'avoya_admin_auth';
+        const CONTENT_KEY = 'avoya_site_content';
+        const PRODUCTS_KEY = 'avoya_products';
+        const ORDERS_KEY = 'avoya_orders';
+        const INBOX_KEY = 'avoya_inbox';
+        const RATINGS_KEY = 'avoya_ratings';
+        const DANA_NUMBER = '0853-4195-4812';
+        const PAYMENT_DURATION = 60 * 60 * 1000; // 60 minutes in milliseconds
+
+        let adminMode = false;
+        let currentCategory = 'all';
+        let paymentTimer = null;
+        let inbox = [];
+        let ratings = [];
+
+        // ===== CLOUD STORAGE LAYER =====
+        // Semua data disimpan ke cloud (window.storage shared=true)
+        // agar terlihat oleh SEMUA perangkat/pengguna
+
+        async function cloudGet(key) {
+            try {
+                const result = await window.storage.get(key, true);
+                return result ? JSON.parse(result.value) : null;
+            } catch (e) {
+                // Key belum ada / error → return null
+                return null;
+            }
+        }
+
+        async function cloudSet(key, value) {
+            try {
+                await window.storage.set(key, JSON.stringify(value), true);
+            } catch (e) {
+                console.warn('Cloud save error:', e);
+            }
+        }
+
+        // Auth tetap pakai localStorage (per-device, bukan shared)
+        function localGet(key) {
+            try { return localStorage.getItem(key); } catch(e) { return null; }
+        }
+        function localSet(key, val) {
+            try { localStorage.setItem(key, val); } catch(e) {}
+        }
+        function localRemove(key) {
+            try { localStorage.removeItem(key); } catch(e) {}
+        }
+
+        // Indikator sinkronisasi
+        function showSyncIndicator(status) {
+            let el = document.getElementById('syncIndicator');
+            if (!el) return;
+            if (status === 'saving') {
+                el.textContent = '🔄 Menyimpan...';
+                el.style.color = '#F59E0B';
+            } else if (status === 'saved') {
+                el.textContent = '✅ Tersimpan';
+                el.style.color = '#10B981';
+                setTimeout(() => { el.textContent = '🌐 Live Sync'; el.style.color = '#6366F1'; }, 1500);
+            } else {
+                el.textContent = '🌐 Live Sync';
+                el.style.color = '#6366F1';
+            }
+        }
+
+        // Auto-polling setiap 5 detik untuk sinkronisasi perubahan dari perangkat lain
+        let lastProductsHash = '';
+        let lastInboxHash = '';
+        let lastRatingsHash = '';
+        let lastContentHash = '';
+
+        async function autoSync() {
+            try {
+                const remoteProducts = await cloudGet(PRODUCTS_KEY);
+                const remoteInbox = await cloudGet(INBOX_KEY);
+                const remoteRatings = await cloudGet(RATINGS_KEY);
+                const remoteContent = await cloudGet(CONTENT_KEY);
+
+                if (remoteProducts) {
+                    const h = JSON.stringify(remoteProducts);
+                    if (h !== lastProductsHash) {
+                        products = remoteProducts;
+                        lastProductsHash = h;
+                        displayProducts();
+                    }
+                }
+                if (remoteInbox) {
+                    const h = JSON.stringify(remoteInbox);
+                    if (h !== lastInboxHash) {
+                        inbox = remoteInbox;
+                        lastInboxHash = h;
+                        updateInboxBadge();
+                    }
+                }
+                if (remoteRatings) {
+                    const h = JSON.stringify(remoteRatings);
+                    if (h !== lastRatingsHash) {
+                        ratings = remoteRatings;
+                        lastRatingsHash = h;
+                        displayRatings();
+                    }
+                }
+                if (remoteContent) {
+                    const h = JSON.stringify(remoteContent);
+                    if (h !== lastContentHash) {
+                        siteContent = remoteContent;
+                        lastContentHash = h;
+                        updateContent();
+                    }
+                }
+            } catch (e) {
+                // Sync error — diam saja, coba lagi berikutnya
+            }
+        }
+
+        // Mulai polling sync setiap 5 detik
+        setInterval(autoSync, 5000);
+
+        // Default content
+        let siteContent = {
+            storeName: 'AvoyaStore',
+            heroTitle: 'Marketplace Akun Game Premium Terpercaya',
+            heroSubtitle: 'Dapatkan akun Roblox, Free Fire, dan Mobile Legends premium dengan harga terbaik. Garansi 100% aman, proses instan, customer service 24/7.',
+            productsDesc: 'Pilih akun game favorit Anda dengan harga spesial',
+            footerDesc: 'Marketplace terpercaya untuk akun game premium. Garansi 100% aman dan terpercaya.',
+            whatsapp: '📱 +62 853-4195-4812',
+            email: '📧 avoyastore@gmail.com'
+        };
+
+        // Default products
+        let products = [
+            {
+                id: 1,
+                category: 'roblox',
+                name: 'Akun Roblox Premium 1000 Robux',
+                price: 150000,
+                badge: 'TERLARIS',
+                shortDesc: 'Akun Roblox premium dengan 1000 Robux siap pakai',
+                fullDesc: 'Akun Roblox premium lengkap dengan 1000 Robux, sudah terverifikasi email, garansi full access',
+                features: ['1000 Robux', 'Premium 1 Bulan', 'Email Access', 'Garansi 7 Hari'],
+                image: 'https://images.unsplash.com/photo-1614294148960-9aa740632a87?w=400&h=300&fit=crop',
+                status: 'available' // available, reserved, sold
+            },
+            {
+                id: 2,
+                category: 'freefire',
+                name: 'Akun FF Diamond 5000',
+                price: 200000,
+                badge: 'HOT DEAL',
+                shortDesc: 'Akun Free Fire dengan 5000 diamond dan skin eksklusif',
+                fullDesc: 'Akun Free Fire level tinggi dengan 5000 diamond, berbagai skin senjata dan karakter legendary',
+                features: ['5000 Diamond', 'Level 60+', 'Skin Legendary', 'Full Akses'],
+                image: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=300&fit=crop',
+                status: 'available'
+            },
+            {
+                id: 3,
+                category: 'mobilelegends',
+                name: 'Akun ML Mythic Glory + 50 Hero',
+                price: 300000,
+                badge: 'PREMIUM',
+                shortDesc: 'Akun Mobile Legends Mythic Glory dengan 50+ hero',
+                fullDesc: 'Akun Mobile Legends rank Mythic Glory dengan koleksi 50+ hero dan berbagai skin epic/legend',
+                features: ['Mythic Glory', '50+ Hero', 'Epic Skin', 'High WinRate'],
+                image: 'https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop',
+                status: 'available'
+            }
+        ];
+
+        let orders = [];
+
+        // Load data from CLOUD (shared across all devices)
+        async function loadData() {
+            showSyncIndicator('saving');
+            try {
+                const savedContent  = await cloudGet(CONTENT_KEY);
+                const savedProducts = await cloudGet(PRODUCTS_KEY);
+                const savedOrders   = await cloudGet(ORDERS_KEY);
+                const savedInbox    = await cloudGet(INBOX_KEY);
+                const savedRatings  = await cloudGet(RATINGS_KEY);
+
+                if (savedContent)  siteContent = savedContent;
+                if (savedProducts) products    = savedProducts;
+                if (savedOrders)   orders      = savedOrders;
+                if (savedInbox)    inbox        = savedInbox;
+                if (savedRatings)  ratings      = savedRatings;
+
+                // Simpan hash awal untuk deteksi perubahan di autoSync
+                lastProductsHash = JSON.stringify(products);
+                lastInboxHash    = JSON.stringify(inbox);
+                lastRatingsHash  = JSON.stringify(ratings);
+                lastContentHash  = JSON.stringify(siteContent);
+            } catch(e) {
+                console.warn('Cloud load error:', e);
+            }
+
+            updateContent();
+            displayProducts();
+            checkExpiredReservations();
+            updateInboxBadge();
+            displayRatings();
+            showSyncIndicator('saved');
+        }
+
+        // Save data to CLOUD (fire-and-forget, tidak perlu await di caller)
+        function saveContent() {
+            showSyncIndicator('saving');
+            cloudSet(CONTENT_KEY, siteContent).then(() => {
+                lastContentHash = JSON.stringify(siteContent);
+                showSyncIndicator('saved');
+            });
+        }
+
+        function saveProducts() {
+            showSyncIndicator('saving');
+            cloudSet(PRODUCTS_KEY, products).then(() => {
+                lastProductsHash = JSON.stringify(products);
+                showSyncIndicator('saved');
+            });
+        }
+
+        function saveOrders() {
+            cloudSet(ORDERS_KEY, orders);
+        }
+
+        function saveInbox() {
+            showSyncIndicator('saving');
+            cloudSet(INBOX_KEY, inbox).then(() => {
+                lastInboxHash = JSON.stringify(inbox);
+                showSyncIndicator('saved');
+            });
+        }
+
+        function saveRatings() {
+            showSyncIndicator('saving');
+            cloudSet(RATINGS_KEY, ratings).then(() => {
+                lastRatingsHash = JSON.stringify(ratings);
+                showSyncIndicator('saved');
+            });
+        }
+
+        // Update content on page
+        function updateContent() {
+            document.querySelectorAll('.editable').forEach(element => {
+                const key = element.getAttribute('data-edit');
+                if (key && siteContent[key]) {
+                    element.textContent = siteContent[key];
+                }
+            });
+        }
+
+        // Check authentication (tetap per-device, hanya admin yang login)
+        function isLoggedIn() {
+            return localGet(AUTH_KEY) === 'true';
+        }
+
+        function checkAuth() {
+            const loggedIn = isLoggedIn();
+            const adminPanel = document.getElementById('adminPanel');
+            const adminToggle = document.getElementById('adminToggle');
+            const loginBtn = document.getElementById('adminLoginBtn');
+            const inboxBtn = document.getElementById('inboxBtn');
+
+            if (loggedIn) {
+                adminPanel.classList.add('show');
+                adminToggle.classList.add('show');
+                inboxBtn.classList.add('show');
+                loginBtn.textContent = '🚪 Logout';
+                loginBtn.onclick = logout;
+                updateInboxBadge();
+            } else {
+                adminPanel.classList.remove('show');
+                adminToggle.classList.remove('show');
+                inboxBtn.classList.remove('show');
+                adminMode = false;
+                document.body.classList.remove('admin-mode');
+                document.getElementById('toggleSwitch').classList.remove('active');
+                loginBtn.textContent = 'Admin Login';
+                loginBtn.onclick = () => document.getElementById('loginModal').classList.add('show');
+            }
+        }
+
+        // Toggle admin mode
+        function toggleAdminMode() {
+            if (!isLoggedIn()) return;
+            
+            adminMode = !adminMode;
+            document.body.classList.toggle('admin-mode', adminMode);
+            document.getElementById('toggleSwitch').classList.toggle('active', adminMode);
+            
+            if (adminMode) {
+                alert('✅ Mode Admin Aktif! Klik pada teks untuk mengedit.');
+            }
+        }
+
+        // Make content editable
+        document.addEventListener('click', (e) => {
+            if (!adminMode) return;
+            
+            const editable = e.target.closest('.editable');
+            if (editable && !editable.classList.contains('editing')) {
+                makeEditable(editable);
+            }
+        });
+
+        function makeEditable(element) {
+            const key = element.getAttribute('data-edit');
+            if (!key) return;
+
+            element.classList.add('editing');
+            const currentText = element.textContent;
+            
+            if (element.tagName === 'P' || element.tagName === 'H1') {
+                const textarea = document.createElement('textarea');
+                textarea.value = currentText;
+                textarea.style.cssText = `
+                    width: 100%;
+                    padding: 0.8rem;
+                    background: var(--dark-light);
+                    border: 2px solid var(--primary);
+                    border-radius: 12px;
+                    color: var(--text);
+                    font-family: inherit;
+                    font-size: inherit;
+                    min-height: 100px;
+                    resize: vertical;
+                `;
+                
+                element.textContent = '';
+                element.appendChild(textarea);
+                textarea.focus();
+                
+                textarea.addEventListener('blur', function() {
+                    element.textContent = this.value;
+                    siteContent[key] = this.value;
+                    saveContent();
+                    element.classList.remove('editing');
+                });
+
+                textarea.addEventListener('keydown', function(e) {
+                    if (e.key === 'Escape') {
+                        element.textContent = currentText;
+                        element.classList.remove('editing');
+                    }
+                });
+            } else {
+                const input = document.createElement('input');
+                input.type = 'text';
+                input.value = currentText;
+                input.style.cssText = `
+                    width: 100%;
+                    padding: 0.5rem;
+                    background: var(--dark-light);
+                    border: 2px solid var(--primary);
+                    border-radius: 8px;
+                    color: var(--text);
+                    font-family: inherit;
+                    font-size: inherit;
+                `;
+                
+                element.textContent = '';
+                element.appendChild(input);
+                input.focus();
+                input.select();
+                
+                input.addEventListener('blur', function() {
+                    element.textContent = this.value;
+                    siteContent[key] = this.value;
+                    saveContent();
+                    element.classList.remove('editing');
+                });
+
+                input.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter') {
+                        this.blur();
+                    } else if (e.key === 'Escape') {
+                        element.textContent = currentText;
+                        element.classList.remove('editing');
+                    }
+                });
+            }
+        }
+
+        // Category filter
+        document.querySelectorAll('.category-tab').forEach(tab => {
+            tab.addEventListener('click', function() {
+                document.querySelectorAll('.category-tab').forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+                currentCategory = this.getAttribute('data-category');
+                displayProducts();
+            });
+        });
+
+        // Price and search filters
+        document.getElementById('minPrice').addEventListener('input', displayProducts);
+        document.getElementById('maxPrice').addEventListener('input', displayProducts);
+        document.getElementById('searchProduct').addEventListener('input', displayProducts);
+
+        // Display products
+        function displayProducts() {
+            const grid = document.getElementById('productGrid');
+            const minPrice = parseInt(document.getElementById('minPrice').value) || 0;
+            const maxPrice = parseInt(document.getElementById('maxPrice').value) || Infinity;
+            const searchTerm = document.getElementById('searchProduct').value.toLowerCase();
+
+            let filtered = products.filter(p => {
+                const matchCategory = currentCategory === 'all' || p.category === currentCategory;
+                const matchPrice = p.price >= minPrice && p.price <= maxPrice;
+                const matchSearch = p.name.toLowerCase().includes(searchTerm) || 
+                                   p.shortDesc.toLowerCase().includes(searchTerm);
+                return matchCategory && matchPrice && matchSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `
+                    <div style="grid-column: 1 / -1; text-align: center; padding: 3rem;">
+                        <p style="font-size: 1.2rem; color: var(--text-muted);">
+                            😔 Tidak ada produk yang sesuai dengan pencarian Anda
+                        </p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = filtered.map(product => {
+                const categoryEmoji = {
+                    'roblox': '🎮',
+                    'freefire': '🔥',
+                    'mobilelegends': '⚔️'
+                };
+
+                const categoryLabel = {
+                    'roblox': 'Roblox',
+                    'freefire': 'Free Fire',
+                    'mobilelegends': 'Mobile Legends'
+                };
+
+                const isAdmin = isLoggedIn();
+                const canOrder = product.status === 'available';
+
+                return `
+                    <div class="product-card ${product.status}" data-product-id="${product.id}" style="position:relative;">
+                        ${product.status === 'sold' ? '<div class="sold-overlay"><div class="sold-stamp">SOLD</div></div>' : ''}
+                        <div style="position: relative;">
+                            <img src="${product.image}" alt="${product.name}" class="product-image">
+                            ${product.badge ? `<div class="product-badge">${product.badge}</div>` : ''}
+                            ${product.status === 'reserved' ? '<div class="status-badge reserved">⏳ RESERVED</div>' : ''}
+                        </div>
+                        <div class="product-content">
+                            <div class="product-category">${categoryEmoji[product.category]} ${categoryLabel[product.category]}</div>
+                            <h3 class="product-name">${product.name}</h3>
+                            <p class="product-desc">${product.shortDesc}</p>
+                            <div class="features-list">
+                                ${product.features.map(f => `<span class="feature-tag">✓ ${f}</span>`).join('')}
+                            </div>
+                            <div class="product-price">Rp ${product.price.toLocaleString('id-ID')}</div>
+                            ${isAdmin ? `
+                                <div class="product-actions single">
+                                    <button class="btn-admin" onclick="editProduct(${product.id})">
+                                        ✏️ Edit Produk
+                                    </button>
+                                </div>
+                            ` : `
+                                <div class="product-actions ${canOrder ? '' : 'single'}">
+                                    ${canOrder ? `
+                                        <button class="btn-order" onclick="openOrderModal(${product.id})">
+                                            🛒 Beli di Web
+                                        </button>
+                                        <a href="https://wa.me/6285341954812?text=Halo%20admin%2C%20saya%20mau%20pesan%20${encodeURIComponent(product.name)}" 
+                                           class="btn-chat" target="_blank">
+                                            💬 Chat Admin
+                                        </a>
+                                    ` : `
+                                        <button class="btn-order" disabled>
+                                            ${product.status === 'reserved' ? '⏳ Sedang Dipesan' : '✅ Terjual'}
+                                        </button>
+                                    `}
+                                </div>
+                            `}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Login
+        document.getElementById('loginForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const phone = document.getElementById('adminPhone').value.replace(/\D/g, '');
+            const password = document.getElementById('adminPassword').value;
+
+            if (phone === ADMIN_PHONE && password === ADMIN_PASSWORD) {
+                localSet(AUTH_KEY, 'true');
+                closeLoginModal();
+                checkAuth();
+                displayProducts();
+                alert('✅ Login berhasil! Anda sekarang bisa mengedit website.');
+            } else {
+                alert('❌ Nomor WhatsApp atau password salah!');
+            }
+        });
+
+        function closeLoginModal() {
+            document.getElementById('loginModal').classList.remove('show');
+            document.getElementById('loginForm').reset();
+        }
+
+        function logout() {
+            if (confirm('Yakin ingin logout?')) {
+                localRemove(AUTH_KEY);
+                location.reload();
+            }
+        }
+
+        document.getElementById('logoutBtn').addEventListener('click', logout);
+
+        // Add product
+        document.getElementById('addProductBtn').addEventListener('click', () => {
+            document.getElementById('formTitle').textContent = 'Tambah Produk';
+            document.getElementById('productForm').reset();
+            document.getElementById('editProductId').value = '';
+            document.getElementById('imagePreview').style.display = 'none';
+            document.getElementById('uploadText').textContent = '📷 Klik untuk upload gambar';
+            document.getElementById('deleteBtn').style.display = 'none';
+            document.getElementById('productFormModal').classList.add('show');
+        });
+
+        // Edit product
+        function editProduct(id) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+
+            document.getElementById('formTitle').textContent = 'Edit Produk';
+            document.getElementById('editProductId').value = product.id;
+            document.getElementById('productCategory').value = product.category;
+            document.getElementById('productName').value = product.name;
+            document.getElementById('productPrice').value = product.price;
+            document.getElementById('productBadge').value = product.badge || '';
+            document.getElementById('productShortDesc').value = product.shortDesc;
+            document.getElementById('productFullDesc').value = product.fullDesc;
+            document.getElementById('productFeatures').value = product.features.join(', ');
+            
+            if (product.image) {
+                document.getElementById('imagePreview').src = product.image;
+                document.getElementById('imagePreview').style.display = 'block';
+                document.getElementById('uploadText').textContent = '📷 Klik untuk ganti gambar';
+            }
+            
+            document.getElementById('deleteBtn').style.display = 'block';
+            document.getElementById('productFormModal').classList.add('show');
+        }
+
+        function closeProductFormModal() {
+            document.getElementById('productFormModal').classList.remove('show');
+        }
+
+        // Preview image
+        function previewImage(input) {
+            if (input.files && input.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    document.getElementById('imagePreview').src = e.target.result;
+                    document.getElementById('imagePreview').style.display = 'block';
+                    document.getElementById('uploadText').textContent = '📷 Klik untuk ganti gambar';
+                }
+                reader.readAsDataURL(input.files[0]);
+            }
+        }
+
+        // Submit product form
+        document.getElementById('productForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const id = document.getElementById('editProductId').value;
+            const productData = {
+                id: id ? parseInt(id) : Date.now(),
+                category: document.getElementById('productCategory').value,
+                name: document.getElementById('productName').value,
+                price: parseInt(document.getElementById('productPrice').value),
+                badge: document.getElementById('productBadge').value,
+                shortDesc: document.getElementById('productShortDesc').value,
+                fullDesc: document.getElementById('productFullDesc').value,
+                features: document.getElementById('productFeatures').value.split(',').map(f => f.trim()),
+                image: document.getElementById('imagePreview').src || 'https://images.unsplash.com/photo-1614294148960-9aa740632a87?w=400&h=300&fit=crop',
+                status: 'available'
+            };
+
+            if (id) {
+                const index = products.findIndex(p => p.id === parseInt(id));
+                // Preserve status when editing
+                productData.status = products[index].status;
+                products[index] = productData;
+            } else {
+                products.push(productData);
+            }
+
+            saveProducts();
+            displayProducts();
+            closeProductFormModal();
+            alert('✅ Produk berhasil disimpan!');
+        });
+
+        // Delete product
+        function deleteProduct() {
+            const id = parseInt(document.getElementById('editProductId').value);
+            if (confirm('❌ Yakin ingin menghapus produk ini?')) {
+                products = products.filter(p => p.id !== id);
+                saveProducts();
+                displayProducts();
+                closeProductFormModal();
+                alert('✅ Produk berhasil dihapus!');
+            }
+        }
+
+        // Order system
+        function openOrderModal(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product || product.status !== 'available') return;
+
+            document.getElementById('orderProductId').value = productId;
+            document.getElementById('orderModal').classList.add('show');
+            startPaymentTimer();
+        }
+
+        function closeOrderModal() {
+            document.getElementById('orderModal').classList.remove('show');
+            document.getElementById('orderForm').reset();
+            document.getElementById('screenshotPreview').style.display = 'none';
+            document.getElementById('screenshotPreview').src = '';
+            document.getElementById('screenshotUploadText').textContent = '📷 Klik untuk upload screenshot bukti transfer';
+            stopPaymentTimer();
+        }
+
+        function startPaymentTimer() {
+            const endTime = Date.now() + PAYMENT_DURATION;
+            
+            paymentTimer = setInterval(() => {
+                const remaining = endTime - Date.now();
+                
+                if (remaining <= 0) {
+                    stopPaymentTimer();
+                    closeOrderModal();
+                    alert('⏰ Waktu pembayaran habis! Silakan pesan kembali.');
+                    return;
+                }
+
+                const minutes = Math.floor(remaining / 60000);
+                const seconds = Math.floor((remaining % 60000) / 1000);
+                document.getElementById('timerDisplay').textContent = 
+                    `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            }, 1000);
+        }
+
+        function stopPaymentTimer() {
+            if (paymentTimer) {
+                clearInterval(paymentTimer);
+                paymentTimer = null;
+            }
+        }
+
+        function copyDanaNumber() {
+            navigator.clipboard.writeText(DANA_NUMBER.replace(/-/g, ''));
+            alert('✅ Nomor DANA berhasil disalin!');
+        }
+
+        // Screenshot preview
+        function previewScreenshot(input) {
+            if (input.files && input.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const preview = document.getElementById('screenshotPreview');
+                    preview.src = e.target.result;
+                    preview.style.display = 'block';
+                    document.getElementById('screenshotUploadText').textContent = '✅ Screenshot berhasil diupload! Klik untuk ganti';
+                }
+                reader.readAsDataURL(input.files[0]);
+            }
+        }
+
+        // Submit order
+        document.getElementById('orderForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const productId = parseInt(document.getElementById('orderProductId').value);
+            const product = products.find(p => p.id === productId);
+            
+            if (!product) return;
+
+            const screenshotPreview = document.getElementById('screenshotPreview');
+            const screenshotData = screenshotPreview.style.display !== 'none' ? screenshotPreview.src : null;
+
+            const orderData = {
+                id: Date.now(),
+                productId: productId,
+                productName: product.name,
+                productPrice: product.price,
+                buyerEmail: document.getElementById('buyerEmail').value,
+                buyerPhone: document.getElementById('buyerPhone').value,
+                buyerName: document.getElementById('buyerName').value,
+                senderNumber: document.getElementById('senderNumber').value,
+                screenshot: screenshotData,
+                status: 'reserved',
+                createdAt: Date.now(),
+                expiresAt: Date.now() + PAYMENT_DURATION
+            };
+
+            // Update product status to reserved
+            const productIndex = products.findIndex(p => p.id === productId);
+            products[productIndex].status = 'reserved';
+            products[productIndex].orderId = orderData.id;
+
+            orders.push(orderData);
+            saveOrders();
+            saveProducts();
+            displayProducts();
+
+            // Push to admin inbox
+            const inboxMsg = {
+                id: Date.now(),
+                type: 'order',
+                orderId: orderData.id,
+                title: `🛒 Pesanan Baru: ${product.name}`,
+                body: `Akun ini telah dipesan, harap cek dana.\n\nPembeli: ${orderData.buyerName}\nWA: ${orderData.buyerPhone}\nEmail: ${orderData.buyerEmail}\nNomor Pengirim: ${orderData.senderNumber}\nHarga: Rp ${product.price.toLocaleString('id-ID')}`,
+                screenshot: screenshotData,
+                status: 'unread', // unread, confirmed, rejected
+                createdAt: Date.now()
+            };
+            inbox.unshift(inboxMsg);
+            saveInbox();
+            updateInboxBadge();
+
+            closeOrderModal();
+            showToast('success', '✅ Pesanan Terkirim!', 'Bukti transfer & data kamu sudah dikirim ke admin. Tunggu konfirmasi ya!');
+        });
+
+        // Check expired reservations
+        function checkExpiredReservations() {
+            const now = Date.now();
+            let hasExpired = false;
+
+            orders.forEach(order => {
+                if (order.status === 'reserved' && order.expiresAt < now) {
+                    order.status = 'expired';
+                    
+                    // Release product
+                    const productIndex = products.findIndex(p => p.id === order.productId);
+                    if (productIndex !== -1) {
+                        products[productIndex].status = 'available';
+                        delete products[productIndex].orderId;
+                        hasExpired = true;
+                    }
+                }
+            });
+
+            if (hasExpired) {
+                saveOrders();
+                saveProducts();
+                displayProducts();
+            }
+
+            // Check again in 1 minute
+            setTimeout(checkExpiredReservations, 60000);
+        }
+
+        // Close modals on outside click
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.classList.remove('show');
+                if (event.target.id === 'orderModal') {
+                    stopPaymentTimer();
+                }
+            }
+        }
+
+        // ===== TOAST NOTIFICATIONS =====
+        function showToast(type, title, msg) {
+            const container = document.getElementById('toastContainer');
+            const icons = { success: '✅', warning: '⚠️', error: '❌', info: 'ℹ️' };
+            const el = document.createElement('div');
+            el.className = `toast ${type}`;
+            el.innerHTML = `
+                <div class="toast-icon">${icons[type] || '📢'}</div>
+                <div class="toast-content">
+                    <div class="toast-title">${title}</div>
+                    <div class="toast-msg">${msg}</div>
+                </div>
+                <div class="toast-progress"></div>
+            `;
+            container.appendChild(el);
+            setTimeout(() => { el.style.opacity = '0'; el.style.transform = 'translateX(60px)'; el.style.transition = 'all 0.4s'; setTimeout(() => el.remove(), 400); }, 4000);
+        }
+
+        // ===== ADMIN INBOX =====
+        function updateInboxBadge() {
+            if (!isLoggedIn()) return;
+            const unread = inbox.filter(m => m.status === 'unread').length;
+            const badge = document.getElementById('inboxBadge');
+            badge.textContent = unread;
+            badge.style.display = unread > 0 ? 'flex' : 'none';
+        }
+
+        function openInboxModal() {
+            renderInboxList();
+            document.getElementById('inboxModal').classList.add('show');
+        }
+
+        function closeInboxModal() {
+            document.getElementById('inboxModal').classList.remove('show');
+        }
+
+        function renderInboxList() {
+            const list = document.getElementById('inboxList');
+            if (inbox.length === 0) {
+                list.innerHTML = '<div class="inbox-empty">📭 Belum ada pesan masuk</div>';
+                return;
+            }
+            list.innerHTML = inbox.map(msg => {
+                const d = new Date(msg.createdAt);
+                const timeStr = d.toLocaleDateString('id-ID', { day: 'numeric', month: 'short' }) + ' ' + d.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' });
+                const bodyEscaped = msg.body.replace(/\n/g, '<br>');
+                let actionsHtml = '';
+                if (msg.status === 'unread') {
+                    actionsHtml = `
+                        <div class="inbox-actions">
+                            <button class="btn-confirm" onclick="confirmPayment('${msg.id}')">✅ Konfirmasi Pembayaran</button>
+                            <button class="btn-reject" onclick="rejectPayment('${msg.id}')">❌ Tolak Pembayaran</button>
+                        </div>
+                    `;
+                } else {
+                    const labelClass = msg.status === 'confirmed' ? 'confirmed' : 'rejected';
+                    const labelText = msg.status === 'confirmed' ? '✅ Pembayaran Dikonfirmasi' : '❌ Pembayaran Ditolak';
+                    actionsHtml = `<span class="inbox-status-label ${labelClass}">${labelText}</span>`;
+                }
+                const screenshotHtml = msg.screenshot ? `<img class="inbox-screenshot" src="${msg.screenshot}" alt="Bukti Transfer" onclick="openFullscreen('${msg.screenshot}')">` : '';
+                return `
+                    <div class="inbox-item ${msg.status}" id="inbox-${msg.id}">
+                        <div class="inbox-item-header">
+                            <div class="inbox-item-title">${msg.title}</div>
+                            <div class="inbox-item-time">${timeStr}</div>
+                        </div>
+                        <div class="inbox-item-body">${bodyEscaped}</div>
+                        ${screenshotHtml}
+                        ${actionsHtml}
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function confirmPayment(msgId) {
+            const msg = inbox.find(m => m.id == msgId);
+            if (!msg) return;
+            msg.status = 'confirmed';
+            // Mark order as confirmed + set product to SOLD
+            const order = orders.find(o => o.id === msg.orderId);
+            if (order) {
+                order.status = 'confirmed';
+                const productIndex = products.findIndex(p => p.id === order.productId);
+                if (productIndex !== -1) {
+                    products[productIndex].status = 'sold';
+                    saveProducts();
+                    displayProducts();
+                }
+                saveOrders();
+            }
+            saveInbox();
+            updateInboxBadge();
+            renderInboxList();
+
+            // Show toast for admin
+            showToast('success', '✅ Pembayaran Dikonfirmasi!', `${msg.title} — pembayaran telah berhasil dikonfirmasi.`);
+
+            // Show buyer notification
+            showBuyerNotif('success',
+                '🎉 Pembayaran Dikonfirmasi!',
+                `Pembayaran untuk pesanan <strong>${msg.title.replace('🛒 Pesanan Baru: ', '')}</strong> telah dikonfirmasi oleh admin!`,
+                '📱 Tunggu WA dari admin untuk menerima akun kamu ya! Biasanya dalam waktu singkat.'
+            );
+        }
+
+        function rejectPayment(msgId) {
+            const msg = inbox.find(m => m.id == msgId);
+            if (!msg) return;
+            msg.status = 'rejected';
+            // Release product
+            const order = orders.find(o => o.id === msg.orderId);
+            if (order) {
+                order.status = 'rejected';
+                const productIndex = products.findIndex(p => p.id === order.productId);
+                if (productIndex !== -1) {
+                    products[productIndex].status = 'available';
+                    delete products[productIndex].orderId;
+                    saveProducts();
+                    displayProducts();
+                }
+                saveOrders();
+            }
+            saveInbox();
+            updateInboxBadge();
+            renderInboxList();
+
+            showToast('error', '❌ Pembayaran Ditolak', `Pesanan ${msg.title.replace('🛒 Pesanan Baru: ', '')} telah ditolak.`);
+
+            // Show buyer rejection notification
+            showBuyerNotif('error',
+                '❌ Maaf, Pembayaran Ditolak',
+                `Pembayaran untuk pesanan <strong>${msg.title.replace('🛒 Pesanan Baru: ', '')}</strong> tidak dapat diverifikasi.`,
+                '🔄 Silakan pesan ulang & pastikan kamu telah membayar, atau hubungi admin untuk memberikan bukti screenshot via WhatsApp.'
+            );
+        }
+
+        // ===== BUYER NOTIFICATION =====
+        function showBuyerNotif(type, title, msg, highlight) {
+            document.getElementById('buyerNotifIcon').textContent = type === 'success' ? '🎉' : '😞';
+            document.getElementById('buyerNotifTitle').textContent = title;
+            document.getElementById('buyerNotifMsg').innerHTML = msg;
+            const hlEl = document.getElementById('buyerNotifHighlight');
+            hlEl.innerHTML = highlight;
+            hlEl.className = 'notif-highlight' + (type === 'error' ? ' error' : '');
+            document.getElementById('buyerNotifModal').classList.add('show');
+        }
+
+        function closeBuyerNotif() {
+            document.getElementById('buyerNotifModal').classList.remove('show');
+        }
+
+        // ===== RATING SYSTEM =====
+        function selectRating(btn) {
+            document.querySelectorAll('.rating-choose-btn').forEach(b => b.classList.remove('selected'));
+            btn.classList.add('selected');
+            document.getElementById('selectedRating').value = btn.getAttribute('data-rating');
+        }
+
+        function openRatingModal() {
+            document.getElementById('ratingModal').classList.add('show');
+        }
+
+        function closeRatingModal() {
+            document.getElementById('ratingModal').classList.remove('show');
+        }
+
+        function submitRating() {
+            const name = document.getElementById('ratingName').value.trim();
+            const product = document.getElementById('ratingProduct').value.trim();
+            const rating = document.getElementById('selectedRating').value;
+
+            if (!name) { showToast('warning', 'Nama kosong!', 'Masukkan nama kamu dulu ya.'); return; }
+            if (!product) { showToast('warning', 'Produk kosong!', 'Tulis produk yang kamu beli.'); return; }
+            if (!rating) { showToast('warning', 'Pilih rating!', 'Kamu belum pilih rating.'); return; }
+
+            const ratingData = {
+                id: Date.now(),
+                name: name,
+                product: product,
+                rating: rating,
+                createdAt: Date.now()
+            };
+            ratings.unshift(ratingData);
+            saveRatings();
+            displayRatings();
+            closeRatingModal();
+            // Reset
+            document.getElementById('ratingName').value = '';
+            document.getElementById('ratingProduct').value = '';
+            document.getElementById('selectedRating').value = '';
+            document.querySelectorAll('.rating-choose-btn').forEach(b => b.classList.remove('selected'));
+            showToast('success', '⭐ Rating Terkirim!', 'Terima kasih atas ulasanmu! 🙏');
+        }
+
+        function displayRatings() {
+            const list = document.getElementById('ratingList');
+            const statsEl = document.getElementById('ratingStats');
+            if (ratings.length === 0) {
+                list.innerHTML = '<div class="rating-empty">Belum ada ulasan. Jadilah yang pertama! 🎉</div>';
+                statsEl.innerHTML = '';
+                return;
+            }
+            const counts = { baik: 0, terbaik: 0, terpercaya: 0, buruk: 0 };
+            ratings.forEach(r => { if (counts[r.rating] !== undefined) counts[r.rating]++; });
+
+            statsEl.innerHTML = `
+                <div class="rating-stat-card"><div class="rating-stat-icon">👍</div><div class="rating-stat-count" style="color:var(--success)">${counts.baik}</div><div class="rating-stat-label">Baik</div></div>
+                <div class="rating-stat-card"><div class="rating-stat-icon">🏆</div><div class="rating-stat-count" style="color:var(--warning)">${counts.terbaik}</div><div class="rating-stat-label">Terbaik</div></div>
+                <div class="rating-stat-card"><div class="rating-stat-icon">🔒</div><div class="rating-stat-count" style="color:var(--secondary)">${counts.terpercaya}</div><div class="rating-stat-label">Terpercaya</div></div>
+                <div class="rating-stat-card"><div class="rating-stat-icon">👎</div><div class="rating-stat-count" style="color:#EF4444">${counts.buruk}</div><div class="rating-stat-label">Buruk</div></div>
+            `;
+
+            const ratingLabels = { baik: '👍 Baik', terbaik: '🏆 Terbaik', terpercaya: '🔒 Terpercaya', buruk: '👎 Buruk' };
+            list.innerHTML = ratings.slice(0, 20).map(r => {
+                const d = new Date(r.createdAt);
+                const timeStr = d.toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
+                const initial = r.name.charAt(0).toUpperCase();
+                return `
+                    <div class="rating-card">
+                        <div class="rating-avatar">${initial}</div>
+                        <div class="rating-info">
+                            <div class="rating-name">${r.name}</div>
+                            <div class="rating-product">🎮 ${r.product}</div>
+                            <div><span class="rating-badge ${r.rating}">${ratingLabels[r.rating]}</span></div>
+                        </div>
+                        <div class="rating-time">${timeStr}</div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // ===== FULLSCREEN IMAGE =====
+        function openFullscreen(src) {
+            document.getElementById('imgFullscreenSrc').src = src;
+            document.getElementById('imgFullscreen').classList.add('show');
+        }
+
+        function closeFullscreen() {
+            document.getElementById('imgFullscreen').classList.remove('show');
+        }
+
+        // Initialize
+        loadData();
+        checkAuth();
+    </script>
+</body>
+</html>
